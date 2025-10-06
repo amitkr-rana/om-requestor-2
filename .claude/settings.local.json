@@ -1,0 +1,40 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git checkout:*)",
+      "Bash(php:*)",
+      "mcp__playwright__browser_click",
+      "mcp__playwright__browser_navigate",
+      "mcp__playwright__browser_console_messages",
+      "mcp__playwright__browser_type",
+      "mcp__playwright__browser_select_option",
+      "mcp__playwright__browser_handle_dialog",
+      "mcp__playwright__browser_network_requests",
+      "mcp__playwright__browser_evaluate",
+      "mcp__playwright__browser_wait_for",
+      "mcp__playwright__browser_take_screenshot",
+      "mcp__playwright__browser_snapshot",
+      "Read(//c/xampp/mysql/bin/**)",
+      "Bash(./mysql.exe -u root -h localhost -e \"SHOW DATABASES;\")",
+      "Bash(./mysql.exe -u root -h localhost u391156245_om_engineers -e \"DESCRIBE vehicles_new;\")",
+      "mcp__playwright__browser_fill_form",
+      "Bash(./mysql.exe -u root -h localhost u391156245_om_engineers -e \"SELECT DISTINCT priority, COUNT(*) as count FROM quotations_new GROUP BY priority ORDER BY priority;\")",
+      "Bash(./mysql.exe:*)",
+      "mcp__playwright__browser_press_key",
+      "Bash(C:/xampp/php/php.exe -l C:/xampp/htdocs/om-requestor/dashboard/quotation_history.php)",
+      "Bash(./C:/xampp/mysql/bin/mysql.exe:*)",
+      "Bash(C:/xampp/php/php.exe -l C:/xampp/htdocs/om-requestor/api/quotation_creator.php)",
+      "Bash(C:/xampp/php/php.exe -l C:/xampp/htdocs/om-requestor/dashboard/quotation_creator.php)",
+      "Bash(/c/xampp/php/php.exe \"C:\\xampp\\htdocs\\om-requestor\\test\\test_email.php\")",
+      "Bash(npm init:*)",
+      "Bash(cat:*)",
+      "Bash(npm install:*)",
+      "Bash(dir:*)",
+      "Bash(mysql:*)",
+      "Read(//c/xampp/php/**)",
+      "Bash(php.exe -l:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
